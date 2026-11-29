@@ -658,6 +658,7 @@ write("llms.txt", `# Be My Guest Lodge
 - In every room: private bathroom, private entrance and patio, air conditioning (cooling and heating), ceiling fan, free Wi-Fi, flat-screen TV with DStv, mini fridge, microwave, tea and coffee
 - Shared: swimming pool, garden, two braais (barbecues), secure off-street parking
 - Services: taxi service, laundry, baby cot and high chair on request, day-trip planning, whale watching and shark cage diving bookings
+- History: in 2024 friends Jan and Bernd took over the long-established B&B and have since renovated, modernised and redesigned it
 - Hosts: Jan & Leona live on site and speak English and Afrikaans
 - Questions in German: the owner family in Germany answers via WhatsApp (German contact button on the German pages)
 ${(CFG.profiles || []).length ? "- Official profiles: " + [CFG.googleMaps, ...CFG.profiles].filter(Boolean).join(" · ") : ""}
@@ -674,7 +675,7 @@ ${(CFG.profiles || []).length ? "- Official profiles: " + [CFG.googleMaps, ...CF
 - Longer stays (tailored rates on request)
 
 ## Kurzfassung (Deutsch)
-Die Be My Guest Lodge ist ein familiengeführtes Gästehaus (B&B oder Selbstversorger) in Table View, Bloubergstrand, Kapstadt. Gastgeber vor Ort sind Jan & Leona (Englisch und Afrikaans); Fragen auf Deutsch beantwortet die Familie in Deutschland per WhatsApp. Bis zu 16 Gäste in fünf Zimmern und einem Family Cottage, Pool, zwei Braai-Plätze, sichere Parkplätze. Strand ca. 5 Min. zu Fuß, Kite Beach gut 10 Min. zu Fuß, City/V&A Waterfront und Flughafen ca. 20–25 Min. mit dem Auto. Direkt buchen: ${CFG.book} · Deutsche Seite: ${BASE}/de/
+Be My Guest Lodge ist ein familiengeführtes Gästehaus (B&B oder Selbstversorger) in Table View, Bloubergstrand, Kapstadt. 2024 haben die Freunde Jan und Bernd das traditionsreiche B&B übernommen und seitdem renoviert, modernisiert und neu gestaltet. Gastgeber vor Ort sind Jan & Leona (Englisch und Afrikaans); Fragen auf Deutsch beantwortet die Familie in Deutschland per WhatsApp. Bis zu 16 Gäste in fünf Zimmern und einem Family Cottage, Pool, zwei Braai-Plätze, sichere Parkplätze. Strand ca. 5 Min. zu Fuß, Kite Beach gut 10 Min. zu Fuß, City/V&A Waterfront und Flughafen ca. 20–25 Min. mit dem Auto. Direkt buchen: ${CFG.book} · Deutsche Seite: ${BASE}/de/
 
 ## Accommodation
 ${Object.entries(E.types).map(([id, x]) => `- [${x.n}](${BASE}/en/accommodation/${id}/): ${x.short}`).join("\n")}
