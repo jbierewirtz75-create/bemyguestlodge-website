@@ -1,0 +1,11 @@
+# Cloudflare Pages _redirects (copied to dist/_redirects by the build)
+# Old WordPress pages that still had Google traffic (Search Console, last 16 months) -> new pages
+/rooms-rates/                /en/accommodation/   301
+/rooms-rates                 /en/accommodation/   301
+/contact-us-2/               /en/#kontakt         301
+/contact-us-2                /en/#kontakt         301
+/gallery-2-2/                /en/#gallery         301
+/gallery-2-2                 /en/#gallery         301
+/guest-lodge-in-cape-town/   /en/                 301
+/guest-lodge-in-cape-town    /en/                 301
+# Spam pages injected by the old hack (/product/…, /category/…) are answered with 410 Gone by functions/_middleware.js
