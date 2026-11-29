@@ -88,6 +88,7 @@ and teasers on the home pages and `/hello/`.
 - **Taxi service** on request – there is **no airport shuttle** · baby cot and high chair on request
 - **Do not mention backup power or solar** (not installed yet)
 - Direct booking: use the booking button/placeholder (the link is maintained centrally in `site.config.json`; currently https://book.nightsbridge.com/28083 – the `?nbid=` variant does not work) · WhatsApp +27 72 838 4490 · info@bemyguestlodge.co.za
+- Story: in 2024 the friends **Jan and Bernd** took over the long-established B&B and have since renovated, modernised and redesigned it (a cosy retreat, **not** "modern"). On-site hosts are **Jan & Leona** – a different Jan. **No surnames** on the website or in posts; never mention Jan/Bernd and the hosts Jan & Leona in the same sentence.
 - Slogan: "Home away from home"
 - German address form: informal singular **"du/dich/dein"** (website and blog)
 - Do not invent prices, discounts, awards or guest quotes.
