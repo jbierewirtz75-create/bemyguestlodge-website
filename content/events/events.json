@@ -239,7 +239,7 @@
     "title_de": "WPMC 8-Stunden-Rennen",
     "start": "2026-12-12",
     "location": "Killarney International Raceway, Table View",
-    "url": "https://sites.google.com/view/wpmcshortcircuit/endurance-series",
+    "url": "https://wpmc.co.za/upcoming-events/",
     "description_en": "The 44th running of Killarney's classic 8-hour endurance race – a full day of motorsport around the corner from the lodge.",
     "description_de": "Zum 44. Mal: das klassische 8-Stunden-Rennen auf Killarney – ein ganzer Tag Motorsport, nur 5 Minuten von der Lodge.",
     "category": "sport",
@@ -509,5 +509,94 @@
     "description_de": "Akustische Liebeslieder und Shakespeare-Sonette zum Valentinstag – nur an zwei Abenden, am 14. und 21. Februar.",
     "category": "music",
     "drive_min": 35
+  },
+  {
+    "title_en": "Street2Strip at Killarney",
+    "title_de": "Street2Strip auf Killarney",
+    "start": "2026-12-02",
+    "location": "Killarney International Raceway, Table View",
+    "url": "https://wpmc.co.za/upcoming-events/",
+    "category": "sport",
+    "drive_min": 5,
+    "description_en": "Street-legal cars line up on the drag strip on a Wednesday evening, 18:30–22:00 – loud fun five minutes from the lodge. Under-12s free.",
+    "description_de": "Straßenautos am Ampelstart: Drag-Racing am Mittwochabend von 18:30 bis 22 Uhr, 5 Minuten von der Lodge. Unter 12 gratis."
+  },
+  {
+    "title_en": "Killarney Car Track School",
+    "title_de": "Killarney Car Track School",
+    "start": "2026-12-05",
+    "location": "Killarney International Raceway, Table View",
+    "url": "https://wpmc.co.za/upcoming-events/",
+    "category": "sport",
+    "drive_min": 5,
+    "description_en": "Last track school of the year – drive the circuit yourself or ride along in a race car (16+). Pre-booking essential.",
+    "description_de": "Letzte Fahrschule auf der Rennstrecke 2026: selbst fahren oder im Rennwagen mitfahren (ab 16). Nur mit Vorbuchung."
+  },
+  {
+    "title_en": "Kirstenbosch Concert: Mandisi Dyantyis",
+    "title_de": "Kirstenbosch-Konzert: Mandisi Dyantyis",
+    "start": "2026-12-06",
+    "location": "Kirstenbosch National Botanical Garden, Newlands",
+    "url": "https://www.sanbi.org/event/kirstenbosch-summer-sunset-concerts-2026/",
+    "category": "music",
+    "drive_min": 35,
+    "description_en": "Jazz trumpeter and singer Mandisi Dyantyis plays a Sunday sunset concert in the garden. Bring a picnic – no alcohol is sold on site.",
+    "description_de": "Jazz-Trompeter und Sänger Mandisi Dyantyis beim Sonntagskonzert im Garten. Nimm ein Picknick mit – Alkohol wird vor Ort nicht verkauft."
+  },
+  {
+    "title_en": "Cape Point Vineyards Christmas Concert with Arno Carstens",
+    "title_de": "Weihnachtskonzert auf Cape Point Vineyards mit Arno Carstens",
+    "start": "2026-12-17",
+    "location": "Cape Point Vineyards, Noordhoek",
+    "url": "https://cpv.co.za/carols-by-candlelight/",
+    "category": "music",
+    "drive_min": 50,
+    "description_en": "Christmas carols and Arno Carstens on the wine estate's picnic lawns. Gates open 16:30, under-12s free, no outside food.",
+    "description_de": "Weihnachtslieder und Arno Carstens auf den Picknickwiesen des Weinguts. Einlass ab 16:30 Uhr, Kinder unter 12 frei, kein eigenes Essen."
+  },
+  {
+    "title_en": "Kirstenbosch Concert: Lira",
+    "title_de": "Kirstenbosch-Konzert: Lira",
+    "start": "2026-12-27",
+    "location": "Kirstenbosch National Botanical Garden, Newlands",
+    "url": "https://www.sanbi.org/event/kirstenbosch-summer-sunset-concerts-2026/",
+    "category": "music",
+    "drive_min": 35,
+    "description_en": "Soul star Lira brings her voice to Kirstenbosch between the holidays.",
+    "description_de": "Soul-Star Lira singt zwischen den Jahren im botanischen Garten – Picknickdecke nicht vergessen."
+  },
+  {
+    "title_en": "New Year's Eve at the V&A Waterfront",
+    "title_de": "Silvester an der V&A Waterfront",
+    "start": "2026-12-31",
+    "location": "Pierhead District, V&A Waterfront",
+    "url": "https://www.waterfront.co.za/events/nye-celebration-at-the-va-waterfront-2026-12-31",
+    "category": "music",
+    "free": true,
+    "drive_min": 25,
+    "description_en": "Free New Year's Eve celebration from 18:00 to 01:00 in the Pierhead District. Line-up to be announced – book your taxi home in advance.",
+    "description_de": "Silvester bei freiem Eintritt von 18 bis 1 Uhr im Pierhead District. Programm folgt – bestell dein Taxi für die Rückfahrt am besten vorher."
+  },
+  {
+    "title_en": "Kirstenbosch Concert: Simphiwe Dana & Selaelo Selota",
+    "title_de": "Kirstenbosch-Konzert: Simphiwe Dana & Selaelo Selota",
+    "start": "2027-01-03",
+    "location": "Kirstenbosch National Botanical Garden, Newlands",
+    "url": "https://www.sanbi.org/event/kirstenbosch-summer-sunset-concerts-2026/",
+    "category": "music",
+    "drive_min": 35,
+    "description_en": "Afro-soul and jazz guitar for the first Sunday of 2027 in the garden.",
+    "description_de": "Afro-Soul und Jazzgitarre am ersten Sonntag des Jahres im botanischen Garten."
+  },
+  {
+    "title_en": "Dave Koz with Chris Walker at Kirstenbosch",
+    "title_de": "Dave Koz mit Chris Walker in Kirstenbosch",
+    "start": "2027-01-23",
+    "location": "Kirstenbosch National Botanical Garden, Newlands",
+    "url": "https://www.sanbi.org/event/dave-koz-with-special-guest-chris-walker-live-at-kirstenbosch/",
+    "category": "music",
+    "drive_min": 35,
+    "description_en": "US saxophonist Dave Koz plays a Saturday evening special in the garden, 18:00–21:00 – bring a picnic.",
+    "description_de": "Saxofonist Dave Koz spielt ein Samstagabend-Sonderkonzert im Garten, 18 bis 21 Uhr – Picknick mitbringen erlaubt."
   }
 ]
