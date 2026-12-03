@@ -598,5 +598,72 @@
     "drive_min": 35,
     "description_en": "US saxophonist Dave Koz plays a Saturday evening special in the garden, 18:00–21:00 – bring a picnic.",
     "description_de": "Saxofonist Dave Koz spielt ein Samstagabend-Sonderkonzert im Garten, 18 bis 21 Uhr – Picknick mitbringen erlaubt."
+  },
+  {
+    "title_en": "Kirstenbosch Concert: Lloyiso",
+    "title_de": "Kirstenbosch-Konzert: Lloyiso",
+    "start": "2027-01-17",
+    "location": "Kirstenbosch National Botanical Garden, Newlands",
+    "url": "https://www.sanbi.org/event/kirstenbosch-summer-sunset-concerts-2026/",
+    "category": "music",
+    "drive_min": 35,
+    "description_en": "Singer-songwriter Lloyiso plays a Sunday sunset concert in the botanical garden below Table Mountain.",
+    "description_de": "Singer-Songwriter Lloyiso beim Sonntagskonzert im botanischen Garten am Tafelberg – Picknickdecke einpacken."
+  },
+  {
+    "title_en": "Kirstenbosch Concert: Just Jinjer & GoodLuck",
+    "title_de": "Kirstenbosch-Konzert: Just Jinjer & GoodLuck",
+    "start": "2027-01-24",
+    "location": "Kirstenbosch National Botanical Garden, Newlands",
+    "url": "https://www.sanbi.org/event/kirstenbosch-summer-sunset-concerts-2026/",
+    "category": "music",
+    "drive_min": 35,
+    "description_en": "Two South African favourites share the Kirstenbosch stage on a summer Sunday evening.",
+    "description_de": "Zwei südafrikanische Lieblingsbands teilen sich an einem Sommersonntag die Bühne in Kirstenbosch."
+  },
+  {
+    "title_en": "Carnival of the Animals – Kids' Concert at Kirstenbosch",
+    "title_de": "Karneval der Tiere – Kinderkonzert in Kirstenbosch",
+    "start": "2027-02-07",
+    "location": "Kirstenbosch National Botanical Garden, Newlands",
+    "url": "https://www.sanbi.org/event/kirstenbosch-summer-sunset-concerts-2026/",
+    "category": "family",
+    "drive_min": 35,
+    "description_en": "Rob van Vuuren and the Cape Town Philharmonic bring Saint-Saëns' animals to life – a garden concert for families.",
+    "description_de": "Rob van Vuuren und das Cape Town Philharmonic erwecken Saint-Saëns' Tiere zum Leben – ein Gartenkonzert für die ganze Familie."
+  },
+  {
+    "title_en": "Kirstenbosch Concert: Will Linley",
+    "title_de": "Kirstenbosch-Konzert: Will Linley",
+    "start": "2027-02-14",
+    "location": "Kirstenbosch National Botanical Garden, Newlands",
+    "url": "https://www.sanbi.org/event/kirstenbosch-summer-sunset-concerts-2026/",
+    "category": "music",
+    "drive_min": 35,
+    "description_en": "A Valentine's Day sunset concert with singer-songwriter Will Linley in the garden.",
+    "description_de": "Valentinstag im Garten: Sonnenuntergangskonzert mit Singer-Songwriter Will Linley."
+  },
+  {
+    "title_en": "Investec Cape Town Art Fair 2027",
+    "title_de": "Investec Cape Town Art Fair 2027",
+    "start": "2027-02-19",
+    "end": "2027-02-21",
+    "location": "CTICC, Cape Town",
+    "url": "https://www.investeccapetownartfair.co.za/",
+    "category": "music",
+    "drive_min": 25,
+    "description_en": "Africa's leading art fair fills the CTICC with galleries and artists from across the continent and beyond.",
+    "description_de": "Afrikas wichtigste Kunstmesse: Galerien und Kunstschaffende aus Afrika und aller Welt im CTICC."
+  },
+  {
+    "title_en": "Kirstenbosch Concert: Mango Groove",
+    "title_de": "Kirstenbosch-Konzert: Mango Groove",
+    "start": "2027-02-21",
+    "location": "Kirstenbosch National Botanical Garden, Newlands",
+    "url": "https://www.sanbi.org/event/kirstenbosch-summer-sunset-concerts-2026/",
+    "category": "music",
+    "drive_min": 35,
+    "description_en": "South African pop legends Mango Groove bring their marabi-pop classics to a Sunday evening in Kirstenbosch.",
+    "description_de": "Die südafrikanische Pop-Legende Mango Groove spielt ihre Klassiker an einem Sonntagabend in Kirstenbosch."
   }
 ]
