@@ -1012,5 +1012,27 @@
     "drive_min": 35,
     "description_en": "Singer and storyteller Nataniël on the open-air stage in Maynardville Park.",
     "description_de": "Sänger und Geschichtenerzähler Nataniël auf der Freilichtbühne im Maynardville Park."
+  },
+  {
+    "title_en": "Killarney Rallycross Year-End Fun Day",
+    "title_de": "Rallycross-Saisonabschluss auf Killarney",
+    "start": "2026-12-16",
+    "location": "Killarney International Raceway, Table View",
+    "url": "https://wpmc.co.za/upcoming-events/",
+    "description_en": "A relaxed rallycross day on the 16 December public holiday, 10am–6pm, five minutes from the lodge. Under-12s get in free.",
+    "description_de": "Rallycross-Spaßtag am Feiertag, 10–18 Uhr, nur 5 Minuten von der Lodge. Kinder unter 12 Jahren haben freien Eintritt.",
+    "category": "sport",
+    "drive_min": 5
+  },
+  {
+    "title_en": "Killarney StreetFest 2026",
+    "title_de": "Killarney StreetFest 2026",
+    "start": "2026-12-27",
+    "location": "Killarney International Raceway, Table View",
+    "url": "https://wpmc.co.za/upcoming-events/",
+    "description_en": "Killarney's last event of the year: a full day of street cars on the track, 9am–5pm. Under-12s get in free.",
+    "description_de": "Das letzte Killarney-Event des Jahres: Straßenautos auf der Rennstrecke, 9–17 Uhr. Kinder unter 12 Jahren haben freien Eintritt.",
+    "category": "sport",
+    "drive_min": 5
   }
 ]
