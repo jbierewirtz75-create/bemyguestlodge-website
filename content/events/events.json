@@ -755,7 +755,8 @@
     "category": "sport",
     "drive_min": 30,
     "description_en": "A summer race day at Kenilworth on the 16 December public holiday.",
-    "description_de": "Renntag in Kenilworth am Feiertag, mitten in der Sommersaison."
+    "description_de": "Renntag in Kenilworth am Feiertag, mitten in der Sommersaison.",
+    "free": true
   },
   {
     "title_en": "Cape Town Carols at Kirstenbosch",
@@ -1034,5 +1035,41 @@
     "description_de": "Das letzte Killarney-Event des Jahres: Straßenautos auf der Rennstrecke, 9–17 Uhr. Kinder unter 12 Jahren haben freien Eintritt.",
     "category": "sport",
     "drive_min": 5
+  },
+  {
+    "title_en": "Swan Lake – Cape Ballet Africa",
+    "title_de": "Schwanensee – Cape Ballet Africa",
+    "start": "2027-02-03",
+    "end": "2027-02-13",
+    "location": "Artscape Opera House, Foreshore, Cape Town",
+    "url": "https://www.artscape.co.za/?p=17200",
+    "category": "music",
+    "drive_min": 25,
+    "description_en": "Cape Ballet Africa dances Swan Lake at the Artscape Opera House for two weeks of evening shows, some with a live orchestra.",
+    "description_de": "Cape Ballet Africa tanzt Schwanensee im Artscape Opera House: zwei Wochen Abendvorstellungen, einige davon mit Live-Orchester."
+  },
+  {
+    "title_en": "Africa's Green Economy Summit 2027",
+    "title_de": "Africa's Green Economy Summit 2027",
+    "start": "2027-02-23",
+    "end": "2027-02-26",
+    "location": "Century City Conference Centre, Century City",
+    "url": "https://wearevuka.com/",
+    "category": "business",
+    "drive_min": 15,
+    "description_en": "Four days on green investment, energy and sustainable industry in Africa, held in Century City – a short drive from the lodge.",
+    "description_de": "Vier Tage zu grünen Investitionen, Energie und nachhaltiger Industrie in Afrika, in Century City – eine kurze Fahrt von der Lodge."
+  },
+  {
+    "title_en": "Africa Energy Indaba 2027",
+    "title_de": "Africa Energy Indaba 2027",
+    "start": "2027-03-02",
+    "end": "2027-03-03",
+    "location": "CTICC, Cape Town",
+    "url": "https://africaenergyindaba.com/events/conference/",
+    "category": "business",
+    "drive_min": 25,
+    "description_en": "The continent's energy sector meets at the CTICC for two conference days on power, gas, renewables and investment.",
+    "description_de": "Die Energiebranche Afrikas trifft sich zwei Konferenztage lang im CTICC: Strom, Gas, Erneuerbare und Investitionen."
   }
 ]
