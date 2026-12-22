@@ -570,12 +570,12 @@
     "title_de": "Silvester an der V&A Waterfront",
     "start": "2026-12-31",
     "location": "Pierhead District, V&A Waterfront",
-    "url": "https://www.waterfront.co.za/events/nye-celebration-at-the-va-waterfront-2026-12-31",
+    "url": "https://www.waterfront.co.za/new-years-eve-celebration",
     "category": "music",
     "free": true,
     "drive_min": 25,
-    "description_en": "Free New Year's Eve celebration from 18:00 to 01:00 in the Pierhead District. Line-up to be announced – book your taxi home in advance.",
-    "description_de": "Silvester bei freiem Eintritt von 18 bis 1 Uhr im Pierhead District. Programm folgt – bestell dein Taxi für die Rückfahrt am besten vorher."
+    "description_en": "Free from 18:00 to 01:00 with Ami Faku, Will Linley, GoldFish and more, plus five minutes of fireworks at midnight. Book your ride home in advance.",
+    "description_de": "Gratis von 18 bis 1 Uhr mit Ami Faku, Will Linley, GoldFish und anderen, dazu fünf Minuten Feuerwerk um Mitternacht. Bestell deine Rückfahrt am besten vorher."
   },
   {
     "title_en": "Kirstenbosch Concert: Simphiwe Dana & Selaelo Selota",
@@ -1106,5 +1106,95 @@
     "drive_min": 35,
     "description_en": "Five days of running in the week after Easter: night run, friendship run, trail runs, the half marathon and the 56 km ultra.",
     "description_de": "Fünf Lauftage in der Woche nach Ostern: Nachtlauf, Friendship Run, Trailläufe, Halbmarathon und der 56-km-Ultra."
+  },
+  {
+    "title_en": "Sundaze at Durbanville Hills: Sunshine Sessions",
+    "title_de": "Sundaze bei Durbanville Hills: Sunshine Sessions",
+    "start": "2026-12-27",
+    "location": "Durbanville Hills wine estate, Durbanville",
+    "url": "https://durbanvillehills.howler.co.za/organisers/21770",
+    "category": "food",
+    "drive_min": 20,
+    "description_en": "A Sunday afternoon of wine, food and DJs with views over the vineyards, from 13:30. Theme: Sunshine Sessions. Tickets are limited, so book ahead and take an Uber.",
+    "description_de": "Sonntagnachmittag mit Wein, Essen und DJs mit Blick über die Reben, ab 13:30 Uhr. Motto: Sunshine Sessions. Tickets sind begrenzt, also früh buchen und Uber nehmen."
+  },
+  {
+    "title_en": "Sundaze at Durbanville Hills: Rosé Society",
+    "title_de": "Sundaze bei Durbanville Hills: Rosé Society",
+    "start": "2027-01-10",
+    "location": "Durbanville Hills wine estate, Durbanville",
+    "url": "https://durbanvillehills.howler.co.za/organisers/21770",
+    "category": "food",
+    "drive_min": 20,
+    "description_en": "A Sunday afternoon of wine, food and DJs with views over the vineyards, from 13:30. Theme: Rosé Society. Tickets are limited, so book ahead and take an Uber.",
+    "description_de": "Sonntagnachmittag mit Wein, Essen und DJs mit Blick über die Reben, ab 13:30 Uhr. Motto: Rosé Society. Tickets sind begrenzt, also früh buchen und Uber nehmen."
+  },
+  {
+    "title_en": "Sundaze at Durbanville Hills: Ultra Violet",
+    "title_de": "Sundaze bei Durbanville Hills: Ultra Violet",
+    "start": "2027-02-07",
+    "location": "Durbanville Hills wine estate, Durbanville",
+    "url": "https://durbanvillehills.howler.co.za/organisers/21770",
+    "category": "food",
+    "drive_min": 20,
+    "description_en": "A Sunday afternoon of wine, food and DJs with views over the vineyards, from 13:30. Theme: Ultra Violet. Tickets are limited, so book ahead and take an Uber.",
+    "description_de": "Sonntagnachmittag mit Wein, Essen und DJs mit Blick über die Reben, ab 13:30 Uhr. Motto: Ultra Violet. Tickets sind begrenzt, also früh buchen und Uber nehmen."
+  },
+  {
+    "title_en": "Sundaze at Durbanville Hills: Terracotta",
+    "title_de": "Sundaze bei Durbanville Hills: Terracotta",
+    "start": "2027-02-28",
+    "location": "Durbanville Hills wine estate, Durbanville",
+    "url": "https://durbanvillehills.howler.co.za/organisers/21770",
+    "category": "food",
+    "drive_min": 20,
+    "description_en": "A Sunday afternoon of wine, food and DJs with views over the vineyards, from 13:30. Theme: Terracotta. Tickets are limited, so book ahead and take an Uber.",
+    "description_de": "Sonntagnachmittag mit Wein, Essen und DJs mit Blick über die Reben, ab 13:30 Uhr. Motto: Terracotta. Tickets sind begrenzt, also früh buchen und Uber nehmen."
+  },
+  {
+    "title_en": "Cape Town Sixes 2027",
+    "title_de": "Cape Town Sixes 2027",
+    "start": "2027-01-07",
+    "end": "2027-01-09",
+    "location": "Western Province Cricket Club, Rondebosch",
+    "url": "https://sixes.howler.co.za/events/cape-town-sixes-2027-b273",
+    "category": "sport",
+    "drive_min": 35,
+    "description_en": "Short-format cricket, padel and hockey for social teams, with a golf day on Thursday and a Barmy Army Legends vs SA Legends match on Saturday.",
+    "description_de": "Cricket, Padel und Hockey im Kurzformat für Freizeitteams, Golf am Donnerstag und am Samstag ein Spiel Barmy Army Legends gegen SA Legends."
+  },
+  {
+    "title_en": "Blouberg Friday Night Market",
+    "title_de": "Blouberg Friday Night Market",
+    "start": "2027-01-29",
+    "location": "Sunningdale Sports Complex, Blouberg",
+    "url": "https://whatsonincapetown.com/exciting-things-to-do-in-cape-town-this-january/",
+    "category": "markets",
+    "drive_min": 5,
+    "description_en": "Street food, crafts and live music from 16:00 to 21:00, just around the corner from the lodge. An easy Friday night without cooking.",
+    "description_de": "Streetfood, Kunsthandwerk und Live-Musik von 16 bis 21 Uhr, gleich um die Ecke der Lodge. Ein entspannter Freitagabend ohne Kochen."
+  },
+  {
+    "title_en": "Cape Town 10s",
+    "title_de": "Cape Town 10s",
+    "start": "2027-02-05",
+    "end": "2027-02-06",
+    "location": "Green Point Common Fields, Green Point",
+    "url": "https://www.quicket.co.za/events/381391-playcoza-cape-town-10s/",
+    "category": "sport",
+    "drive_min": 25,
+    "description_en": "Two days of social team sport with seven sports and games, rugby legends, music on three stages and a fancy-dress parade on Friday. Under-10s free.",
+    "description_de": "Zwei Tage Freizeit-Teamsport mit sieben Sportarten und Spielen, Rugby-Legenden, Musik auf drei Bühnen und Kostümparade am Freitag. Unter 10 frei."
+  },
+  {
+    "title_en": "IIHF U18 Ice Hockey World Championship, Division IV",
+    "title_de": "Eishockey-U18-WM, Division IV",
+    "start": "2027-02-22",
+    "end": "2027-02-28",
+    "location": "Cape Town (venue to be confirmed)",
+    "url": "https://www.iihf.com/en/tournaments?tournamentType=WM18&selectedSeason=2027&tournamentCategory=worlds",
+    "category": "sport",
+    "description_en": "Under-18 national teams, hosts South Africa among them, play a week-long world championship tournament in Cape Town. Ice hockey in summer.",
+    "description_de": "U18-Nationalteams, darunter Gastgeber Südafrika, spielen eine Woche lang ein WM-Turnier in Kapstadt. Eishockey mitten im Sommer."
   }
 ]
