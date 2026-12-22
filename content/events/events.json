@@ -1071,5 +1071,40 @@
     "drive_min": 25,
     "description_en": "The continent's energy sector meets at the CTICC for two conference days on power, gas, renewables and investment.",
     "description_de": "Die Energiebranche Afrikas trifft sich zwei Konferenztage lang im CTICC: Strom, Gas, Erneuerbare und Investitionen."
+  },
+  {
+    "title_en": "Cape Town Cycle Tour 2027",
+    "title_de": "Cape Town Cycle Tour 2027",
+    "start": "2027-03-14",
+    "location": "Grand Parade, Cape Town (start)",
+    "url": "https://capetowncycletour.com/",
+    "category": "sport",
+    "drive_min": 25,
+    "description_en": "The world's largest timed cycle race loops 109 km around the Cape Peninsula. Race numbers are collected at the expo from 11 to 13 March.",
+    "description_de": "Das größte Radrennen mit Zeitnahme der Welt: 109 km rund um die Kap-Halbinsel. Deine Startnummer holst du vom 11. bis 13. März auf der Expo ab."
+  },
+  {
+    "title_en": "La Traviata – The Ballet",
+    "title_de": "La Traviata – das Ballett",
+    "start": "2027-03-12",
+    "end": "2027-03-28",
+    "location": "Artscape, Foreshore",
+    "url": "https://capetowncityballet.org.za/?p=2403",
+    "category": "music",
+    "drive_min": 25,
+    "description_en": "Cape Town City Ballet dances Verdi's tragic love story, with the Cape Town Philharmonic playing live.",
+    "description_de": "Das Cape Town City Ballet tanzt Verdis tragische Liebesgeschichte, live begleitet vom Cape Town Philharmonic."
+  },
+  {
+    "title_en": "Two Oceans Marathon Week 2027",
+    "title_de": "Two Oceans Marathon Woche 2027",
+    "start": "2027-03-31",
+    "end": "2027-04-04",
+    "location": "UCT, Rondebosch",
+    "url": "https://www.twooceansmarathon.org.za/",
+    "category": "sport",
+    "drive_min": 35,
+    "description_en": "Five days of running in the week after Easter: night run, friendship run, trail runs, the half marathon and the 56 km ultra.",
+    "description_de": "Fünf Lauftage in der Woche nach Ostern: Nachtlauf, Friendship Run, Trailläufe, Halbmarathon und der 56-km-Ultra."
   }
 ]
