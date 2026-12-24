@@ -1196,5 +1196,17 @@
     "category": "sport",
     "description_en": "Under-18 national teams, hosts South Africa among them, play a week-long world championship tournament in Cape Town. Ice hockey in summer.",
     "description_de": "U18-Nationalteams, darunter Gastgeber Südafrika, spielen eine Woche lang ein WM-Turnier in Kapstadt. Eishockey mitten im Sommer."
+  },
+  {
+    "title_en": "Silo Concerts: Puesta Del Sol",
+    "title_de": "Silo Concerts: Puesta Del Sol",
+    "start": "2027-01-08",
+    "location": "Silo District, V&A Waterfront",
+    "url": "https://www.waterfront.co.za/events/silo-concerts-2027-01-08",
+    "category": "music",
+    "free": true,
+    "drive_min": 25,
+    "description_en": "A free open-air Latin evening in the Silo District below the Zeitz MOCAA, from 7pm to 8pm. Start your Friday night by the harbour.",
+    "description_de": "Gratis Latin-Abend unter freiem Himmel im Silo District unterhalb des Zeitz MOCAA, 19 bis 20 Uhr. Dein Freitagabend beginnt am Hafen."
   }
 ]
