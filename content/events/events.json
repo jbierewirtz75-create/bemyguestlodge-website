@@ -1208,5 +1208,41 @@
     "drive_min": 25,
     "description_en": "A free open-air Latin evening in the Silo District below the Zeitz MOCAA, from 7pm to 8pm. Start your Friday night by the harbour.",
     "description_de": "Gratis Latin-Abend unter freiem Himmel im Silo District unterhalb des Zeitz MOCAA, 19 bis 20 Uhr. Dein Freitagabend beginnt am Hafen."
+  },
+  {
+    "title_en": "SiGMA Africa 2027",
+    "title_de": "SiGMA Africa 2027",
+    "start": "2027-02-15",
+    "end": "2027-02-17",
+    "location": "Grand Arena, GrandWest, Goodwood",
+    "url": "https://sigma.world/africa/2027",
+    "category": "business",
+    "drive_min": 20,
+    "description_en": "Three days of conference, expo, start-up pitches and awards for Africa's gaming-tech industry at GrandWest's Grand Arena.",
+    "description_de": "Drei Tage Konferenz, Messe, Start-up-Pitches und Awards der Gaming-Tech-Branche Afrikas in der Grand Arena von GrandWest."
+  },
+  {
+    "title_en": "Investec South African Open 2027",
+    "title_de": "Investec South African Open 2027",
+    "start": "2027-03-04",
+    "end": "2027-03-07",
+    "location": "Stellenbosch Golf Club, Stellenbosch",
+    "url": "https://www.investec.com/en_us/welcome-to-investec/press/investec-sa-open-heads-back-to-stellenbosch.html",
+    "category": "sport",
+    "drive_min": 45,
+    "description_en": "The 116th South African Open returns to Stellenbosch Golf Club, co-sanctioned by the Sunshine Tour, DP World Tour and PGA TOUR.",
+    "description_de": "Die 116. South African Open kehrt in den Stellenbosch Golf Club zurück, als Turnier von Sunshine Tour, DP World Tour und PGA TOUR."
+  },
+  {
+    "title_en": "Virgin Active HYROX Cape Town 2027",
+    "title_de": "Virgin Active HYROX Kapstadt 2027",
+    "start": "2027-03-25",
+    "end": "2027-03-28",
+    "location": "CTICC, Convention Square, Cape Town",
+    "url": "https://hyrox.com/event/virgin-active-hyrox-cape-town/",
+    "category": "sport",
+    "drive_min": 25,
+    "description_en": "The fitness race of running and functional workout stations fills the CTICC for four days. Spectator tickets are available too.",
+    "description_de": "Das Fitness-Rennen aus Laufen und Workout-Stationen füllt vier Tage lang das CTICC. Zuschauertickets gibt es auch."
   }
 ]
